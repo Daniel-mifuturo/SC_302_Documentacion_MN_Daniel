@@ -1,1 +1,4 @@
-# SC_302_Documentacion_MN_Daniel
+# SC\_302\_Documentacion\_MN\_Daniel
+
+Esta es	mi primera práctica con GitHub.
+
